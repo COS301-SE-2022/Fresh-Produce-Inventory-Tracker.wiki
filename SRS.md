@@ -28,9 +28,6 @@ Optional requirements:
 * The system should provide the most optimal stock placement (where to keep stock based on trends).
 * The system should identify fresh Stock disease.
 
-### Use cases
-### Requirements
-### Subsystems
 ## Service Contracts
 ## Class diagram
 ## Quality requirements
