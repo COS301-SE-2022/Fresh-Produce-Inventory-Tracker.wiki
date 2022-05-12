@@ -38,28 +38,36 @@ Optional requirements:
 
 ## User Stories, Use Cases and Use Case Diagrams
 ### User Stories
-* US01: The user should be able to upload an image of an item.
-* US02: The user should be able to upload scale attributes.
-* US03: The user should be notified when a particular item/shelf is low in stock
+* US01: The system should allow any user to upload an image.
+* US02: The system should allow any user to upload scale attributes.
+* US03: The user should be notified when a particular item/shelf is low in stock.
 * US04: The user should be able to see the current stock of an item.
+* US05: The system should allow any user to reset their password.
 
 ### Use Cases and Use Case Diagrams
 * User subsystem:
 
-UC1.1. The system should allow any user to upload an image.
-UC1.2. The system should allow any user to upload scale attributes.
-UC1.3. The system should allow any user to reset their password.
+UC1.1.  The user should be able to upload an image of an item.
+UC1.2.  The user should be able to upload scale attributes.
+UC1.3.  The user should be able to reset their password.
 
 ![DACERS Use Case Diagram](https://user-images.githubusercontent.com/94830893/168119551-67dcf526-e3fc-4dd0-92b5-2f52b6117b29.PNG)
 
 * Notify subsystem:
 
-UC2.1. The system should notify the user for specific events (i.e., resetting a password or when stock is low for a specific product).
-UC2.2. The system should notify users.
+UC2.1. The user should be notified for specific events (i.e., resetting a password or when stock is low for a specific product).
+UC2.2. The user should be notified about 'freshness' of their specific produce.
 
 * Upload subsystem:
 
+UC3.1. The user should be able to input scale attributes.
+UC3.2. The user should be able to upload an image of an item of produce.
+
 * Feedback subsystem:
+
+UC4.1. The user should be able to view the current stock of a specific item.
+UC4.2. The user should be able to view trends about their produce.
+UC4.3 The user should be able to view analytics of the most optimal shelf placement for their produce.
 
 ***
 
