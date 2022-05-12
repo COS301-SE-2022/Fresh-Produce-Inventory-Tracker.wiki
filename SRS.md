@@ -1,6 +1,9 @@
 # Fresh Produce Inventory Tracker
-## Introduction
-### 1.1Perpose
+## 1. Introduction
+### 1.1 Purpose
+### 1.2 Scope
+#### 1.2.1 Product Scope
+#### 1.2.2 Project Scope
 ## User characteristics
 ## Functional requirements
 ### Use cases
