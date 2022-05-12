@@ -3,6 +3,10 @@
 ### 1.1 Purpose
 Allow various fresh-produce store owners to use this system to keep track of their inventory,  manage stock count and monitor product freshness.
 ### 1.2 Scope
+#### 1.2.1 Product Scope
+The Product must provide the users with information that will assist them on understanding stock trends and the sales in their geographical location to alter and guide their decisions to ensure a higher monthly profit and reduce waist to a minimum 
+
+#### 1.2.2 Project Scope
 The fresh-produce tracker will track the stock and quality of products through various methods.
 A high level overview consists of: 
 * A scale which is placed at the bottom of a shelf to determine stock levels using the initial combined weight of all individual items on the shelf - compared to the current combined weight of items on the shelf in order to calculate the current quantity of that specific item in stock, and notifying the store owner if stocks are getting low.
@@ -10,10 +14,6 @@ A high level overview consists of:
 
 Furthermore the system will be easy to use and helpful statistical graphs and charts will be generated and displayed to give the user a friendly, informing and understanding User Interface (UI).
 Security measures will be implemented to ensure the safe and ethical use of the fresh-produce tracker.
-
-#### 1.2.1 Product Scope
-
-#### 1.2.2 Project Scope
 ## User characteristics
 ## Functional requirements
 ### Use cases
