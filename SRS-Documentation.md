@@ -232,5 +232,6 @@ Post-conditions:
 
 ## Trace-ability matrix
 
-![DACERS - Traceability Matrix FINAL](https://user-images.githubusercontent.com/94830893/168118139-103e391b-0519-463e-a041-d1373f2a6f7f.PNG)
+![image](https://user-images.githubusercontent.com/94830893/168131459-542dc155-a8f9-4ce5-bae3-81a8b6be576b.png)
+
 
