@@ -10,7 +10,7 @@ The Product must provide the users with information that will assist them on und
 The fresh-produce tracker will track the stock and quality of products through various methods.
 A high level overview consists of: 
 * A scale which is placed at the bottom of a shelf to determine stock levels using the initial combined weight of all individual items on the shelf - compared to the current combined weight of items on the shelf in order to calculate the current quantity of that specific item in stock, and notifying the store owner if stocks are getting low.
-* An imaging system will be used to take photos of products periodically and various methods will then be used alongside an AI-analyzer and sell by dates to determine the freshness.
+* An imaging system will be used where the user will upload photos of products periodically and various methods will then be used alongside an AI-analyzer and sell by dates to determine the freshness.
 
 Furthermore the system will be easy to use and helpful statistical graphs and charts will be generated and displayed to give the user a friendly, informing and understanding User Interface (UI).
 Security measures will be implemented to ensure the safe and ethical use of the fresh-produce tracker.
