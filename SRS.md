@@ -63,8 +63,7 @@ Context/scenario:
 
 Pre-conditions:
 * The user must have a registered account.
-
-*A valid email address and password must be provided.
+* A valid email address and password must be provided.
 
 
 Post-conditions:
@@ -85,11 +84,11 @@ Pre-conditions:
 Post-conditions:
 * A freshness evaluation will be returned
 
-### 3.4 
+### 3.4 Forgotten Password 
 Service Contract summary: 
 
 Actors: 
-* 
+* The client (fresh-produce store owner)
 
 Context/scenario: 
 * 
