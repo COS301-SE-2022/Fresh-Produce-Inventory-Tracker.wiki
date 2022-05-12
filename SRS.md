@@ -48,11 +48,11 @@ Optional requirements:
 > The fresh-produce tracker must be accessible at any time to any store owner.
 * Usability: 
 > The fresh-produce tracker must also allow for simple creation of user accounts as well as easy navigation throughout all pages of the system. This will be prioritised in the front-end.
-Scalability:
+* Scalability:
 > The fresh-produce tracker must account for multiple concurrent users and should be able to add large groups of user accounts (i.e., new fresh produce distributors) or large groups of items (i.e., setting up a produce store for the first time).
-Performance:
+* Performance:
 > User accounts should be created within a reasonable timeframe. Owner accounts must be able to immediately view the stock of an item.
-Maintainability:
+* Maintainability:
 > Database tables should be kept up to date and tested. 
 
 ## Trace-ability matrix
