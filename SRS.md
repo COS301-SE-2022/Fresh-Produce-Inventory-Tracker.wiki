@@ -22,17 +22,17 @@ Security measures will be implemented to ensure the safe and ethical use of the 
 The fresh-produce tracker’s users will be fresh-produce store owners who are attempting to minimise the waste of products and optimise storage. Store owners should be technologically able to upload an image to the system, otherwise no technological expertise is required to operate the system. These store owners could be from any store which has been registered.
 
 ### 2.2 Functional requirements
-* The system should allow the user to reset their password if it has been forgotten.
-* The system should receive item attributes from the user (i.e., the individual weight of an item as well as the quantity for that specific item on a single shelf).
-* The system should keep the stock count of inventory items using a scale.
-* The system should be able to notify the user when specific events occur (i.e., forgotten password, low item stock).
-* The system should receive images of produce on a specific shelf uploaded by the user.
-* The system should monitor and report on ‘freshness’ of perishable items.
+* FR1. The system should allow the user to reset their password if it has been forgotten.
+* FR2. The system should receive item attributes from the user (i.e., the individual weight of an item as well as the quantity for that specific item on a single shelf).
+* FR3. The system should keep the stock count of inventory items using a scale.
+* FR4. The system should be able to notify the user when specific events occur (i.e., forgotten password, low item stock).
+* FR5. The system should receive images of produce on a specific shelf uploaded by the user.
+* FR6. The system should monitor and report on ‘freshness’ of perishable items.
 
 Optional requirements:
-* The system should provide stock trends (general timeframes for stock).
-* The system should provide the most optimal stock placement (where to keep stock based on trends).
-* The system should identify fresh Stock disease.
+* FR7. The system should provide stock trends (general timeframes for stock).
+* FR8. The system should provide the most optimal stock placement (where to keep stock based on trends).
+* FR9. The system should identify fresh Stock disease.
 
 ***
 
