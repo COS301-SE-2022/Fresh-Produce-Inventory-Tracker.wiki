@@ -36,8 +36,8 @@ Optional requirements:
 
 ***
 
-## User Stories, Use Cases and Use Case Diagrams
-### User Stories
+## 3. User Stories, Use Cases and Use Case Diagrams
+### 3.1 User Stories
 * US01: As the user, I want to be able to upload an image of an item of produce.
 * US02: As the user, I want to be able to upload scale attributes.
 * US03: As the user, I want to be be notified by the system when a particular item/shelf is low in stock.
@@ -45,7 +45,7 @@ Optional requirements:
 * US05: As the user, I want to be able to reset my password.
 * US06: As the user, I want to be able to see trends/analytics about my produce.
 
-### Use Cases and Use Case Diagrams
+### 3.2 Use Cases and Use Case Diagrams
 * User subsystem:
 
 UC1.1.  The user should be able to upload an image of an item.
@@ -84,8 +84,8 @@ UC4.3 The user should be able to view analytics of the most optimal shelf placem
 
 ***
 
-## 3. Service Contracts
-### 3.1 Sign Up
+## 4. Service Contracts
+### 4.1 Sign Up
 Service Contract summary: Sign up will create a user account for the client using the username and password they have entered.
 
 Actors: 
@@ -101,7 +101,7 @@ Post-conditions:
 * A user must have been created and appear in the database.
 * The user will be transported to the produce stock page.
 
-### 3.2 Login
+### 4.2 Login
 Service Contract summary: Login requests a user email and password.
 
 Actors: 
@@ -118,7 +118,7 @@ Pre-conditions:
 Post-conditions:
 * The user will be signed into the system and navigated to the main/landing page.
 
-### 3.3 Upload Image
+### 4.3 Upload Image
 Service Contract summary: Upload Image will receive an image from the user and will be stored in the users img file. The name of the image will be stored in the database.
 
 Actors: 
@@ -133,7 +133,7 @@ Pre-conditions:
 Post-conditions:
 * A freshness evaluation will be returned
 
-### 3.4 Forgotten Password 
+### 4.4 Forgotten Password 
 Service Contract summary: 
 
 Actors: 
@@ -152,7 +152,7 @@ Post-conditions:
 * Can now login to the system with their credentials and see relevant statistics. 
 
 
-### 3.5 Upload Scale Attributes
+### 4.5 Upload Scale Attributes
 Service Contract summary: Upload Scale Attributes will receive various attributes about a scale (i.e., scale ID, type and weight of item, quantity of item) from the user and will be stored in the database.
 
 Actors: 
@@ -167,7 +167,7 @@ Pre-conditions:
 Post-conditions:
 * Attributes about the scale will be stored in the database.
 
-### 3.6 Notify User
+### 4.6 Notify User
 Service Contract summary: Send a notification to the user when they update their password or if stock for a specific item is low.
 
 Actors: 
@@ -182,7 +182,7 @@ Pre-conditions:
 Post-conditions:
 * The specific user will be notified.
 
-### 3.7 Give Trend Feedback
+### 4.7 Give Trend Feedback
 Service Contract summary: Supplying the user with accurate information and representing it in grapes for context
 
 Actors: 
@@ -198,7 +198,7 @@ Pre-conditions:
 Post-conditions:
 * Visual representation of data
 
-### 3.8 Give Freshness Feedback
+### 4.8 Give Freshness Feedback
 Service Contract summary: Give Freshness Feedback will provide the user with feedback on the freshness of items.
 
 Actors: 
