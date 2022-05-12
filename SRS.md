@@ -91,15 +91,19 @@ Actors:
 * The client (fresh-produce store owner)
 
 Context/scenario: 
-* 
+* When a registered user forgot their login credentials and needs to access their profile - they then reset their password and will now be able to Login via their new password 
 
 Pre-conditions:
-* 
+* Must have an account
+* Must have access to emails from the known email address
+
 
 Post-conditions:
-* 
+* User updates password 
+* Can now login to the system with their credentials and see relevant statistics. 
 
-### 3.5
+
+### 3.5 
 Service Contract summary: 
 
 Actors: 
