@@ -53,19 +53,21 @@ Post-conditions:
 * The user will be transported to the produce stock page.
 
 ### 3.2 Login
-Service Contract summary: 
+Service Contract summary: Login requests a user email and password.
 
 Actors: 
-* 
+* The User is the client of the system.
 
 Context/scenario: 
-* 
+* The user is on the login page and wants access to the system they pass in their information. That information is verified by the system and grants or denies access.
 
 Pre-conditions:
-* 
+* The user must have a registered account.
+*A valid email address and password must be provided.
+
 
 Post-conditions:
-* 
+* The user will be signed into the system and navigated to the main/landing page.
 
 ### 3.3 Upload Image
 Service Contract summary: Upload Image will receive an image from the user and upload it to the data base.
