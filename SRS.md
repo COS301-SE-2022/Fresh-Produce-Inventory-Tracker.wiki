@@ -183,3 +183,5 @@ Post-conditions:
 > Database tables should be kept up to date and tested. 
 
 ## Trace-ability matrix
+![DACERS - Traceability matrix](https://user-images.githubusercontent.com/94830893/168107495-c75aecce-755f-4480-96aa-035c0a51a91d.PNG)
+
