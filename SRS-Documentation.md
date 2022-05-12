@@ -137,7 +137,7 @@ Pre-conditions:
 * Image must be the correct file type (.jpg).
 
 Post-conditions:
-* A freshness evaluation will be returned
+* A freshness evaluation will be returned.
 
 ### 4.4 Forgotten Password 
 Service Contract summary: 
