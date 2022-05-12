@@ -58,6 +58,7 @@ UC1.3.  The user should be able to reset their password.
 * Notify subsystem:
 
 UC2.1. The user should be notified for specific events (i.e., resetting a password or when stock is low for a specific product).
+
 UC2.2. The user should be notified about 'freshness' of their specific produce.
 
 ![DACERS NOTIFY Use Case Diagram FINAL](https://user-images.githubusercontent.com/94830893/168130467-83858e20-06af-4707-a677-4d0f526c7a6a.PNG)
@@ -65,6 +66,7 @@ UC2.2. The user should be notified about 'freshness' of their specific produce.
 * Upload subsystem:
 
 UC3.1. The user should be able to input scale attributes.
+
 UC3.2. The user should be able to upload an image of an item of produce.
 
 ![DACERS UPLOAD Use Case Diagram (1)](https://user-images.githubusercontent.com/94830893/168129572-f73a8698-4027-4e4a-b9a0-546b8613a12e.PNG)
@@ -72,7 +74,9 @@ UC3.2. The user should be able to upload an image of an item of produce.
 * Feedback subsystem:
 
 UC4.1. The user should be able to view the current stock of a specific item.
+
 UC4.2. The user should be able to view trends about their produce.
+
 UC4.3 The user should be able to view analytics of the most optimal shelf placement for their produce.
 
 ![DACERS FEEDBACK Use Case Diagram)](https://user-images.githubusercontent.com/94830893/168129974-d2a47197-c9ed-4958-8a4d-67c48ae2d682.PNG)
