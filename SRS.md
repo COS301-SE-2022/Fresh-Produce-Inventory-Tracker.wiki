@@ -15,7 +15,13 @@ A high level overview consists of:
 Furthermore the system will be easy to use and helpful statistical graphs and charts will be generated and displayed to give the user a friendly, informing and understanding User Interface (UI).
 Security measures will be implemented to ensure the safe and ethical use of the fresh-produce tracker.
 ## User characteristics
+The fresh-produce tracker’s users will be fresh-produce store owners who are attempting to minimise the waste of products and optimise storage. Store owners should be technologically able to upload an image to the system, otherwise no technological expertise is required to operate the system. These store owners could be from any store which has been registered.
 ## Functional requirements
+The system should receive the individual weight of an item as well as item quantity for that specific shelf from the user.
+The system should keep the stock count of inventory items using a scale.
+The system should notify the user when a particular item/shelf is low in stock.
+The system should receive images of produce on a specific shelf uploaded by the user.
+The system should monitor and report on ‘freshness’ of perishable items.
 ### Use cases
 ### Requirements
 ### Subsystems
