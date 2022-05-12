@@ -46,7 +46,7 @@ Pre-conditions:
 * The user may not already have registered.
 Post-conditions:
 * A user must have been created and appear in the database.
-The user will be transported to the produce stock page.
+* The user will be transported to the produce stock page.
 
 ***
 
