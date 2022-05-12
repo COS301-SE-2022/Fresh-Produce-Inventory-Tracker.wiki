@@ -172,7 +172,7 @@ Post-conditions:
 
 ## Quality requirements
 * Availability:
-> The fresh-produce tracker must be accessible at any time to any store owner.
+> The fresh-produce tracker must be accessible at least 95% of the time to any store owner.
 * Usability: 
 > The fresh-produce tracker must also allow for simple creation of user accounts as well as easy navigation throughout all pages of the system. This will be prioritised in the front-end.
 * Scalability:
