@@ -22,6 +22,12 @@ The fresh-produce tracker’s users will be fresh-produce store owners who are a
 * The system should notify the user when a particular item/shelf is low in stock.
 * The system should receive images of produce on a specific shelf uploaded by the user.
 * The system should monitor and report on ‘freshness’ of perishable items.
+
+##Optional requirements:
+*The system should provide stock trends (general timeframes for stock).
+*The system should provide the most optimal stock placement (where to keep stock based on trends).
+*The system should identify fresh Stock disease.
+
 ### Use cases
 ### Requirements
 ### Subsystems
