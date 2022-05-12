@@ -4,7 +4,7 @@
 
 ## 1. Introduction
 ### 1.1 Purpose
-Allow various fresh-produce store owners to use this system to keep track of their inventory,  manage stock count and monitor product freshness.
+Allow various fresh produce store owners to use this system to keep track of their inventory,  manage stock count and monitor product freshness.
 ### 1.2 Scope
 #### 1.2.1 Product Scope
 The Product must provide the users with information that will assist them on understanding stock trends and the sales in their geographical location to alter and guide their decisions to ensure a higher monthly profit and reduce waist to a minimum 
