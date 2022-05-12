@@ -70,7 +70,7 @@ Post-conditions:
 * The user will be signed into the system and navigated to the main/landing page.
 
 ### 3.3 Upload Image
-Service Contract summary: Upload Image will receive an image from the user and upload it to the data base.
+Service Contract summary: Upload Image will receive an image from the user and will be stored in the users img file. The name of the image will be stored in the database.
 
 Actors: 
 * The user (fresh-produce store owner).
@@ -88,7 +88,7 @@ Post-conditions:
 Service Contract summary: 
 
 Actors: 
-* The client (fresh-produce store owner)
+* The client (fresh-produce store owner).
 
 Context/scenario: 
 * When a registered user forgot their login credentials and needs to access their profile - they then reset their password and will now be able to Login via their new password 
@@ -104,64 +104,65 @@ Post-conditions:
 
 
 ### 3.5 Upload Scale Attributes
-Service Contract summary: 
+Service Contract summary: Upload Scale Attributes will receive various attributes about a scale (i.e., scale ID, type and weight of item, quantity of item) from the user and will be stored in the database.
 
 Actors: 
-* 
+* The user (fresh-produce store owner)
 
 Context/scenario: 
-* 
+* The user would like to track the stock of a specific item, hence they input certain attributes which are needed by the system in order to so.
 
 Pre-conditions:
-* 
+* N/A
 
 Post-conditions:
-* 
+* Attributes about the scale will be stored in the database.
 
 ### 3.6 Notify User
-Service Contract summary: 
+Service Contract summary: Send a notification to the user when they update their password or if stock for a specific item is low.
 
 Actors: 
-* 
+* The client (fresh-produce store owner)
 
 Context/scenario: 
-* 
+* An event occurs in which the user needs to be notified by email. 
 
 Pre-conditions:
-* 
+* The user must be registered with a functional email address. 
 
 Post-conditions:
-* 
+* The specific user will be notified.
 
 ### 3.7 Give Trend Feedback
-Service Contract summary: 
+Service Contract summary: Supplying the user with accurate information and representing it in grapes for context
 
 Actors: 
-* 
+* AI
 
 Context/scenario: 
-* 
+* Present meaningful data about the clients store sales
 
 Pre-conditions:
-* 
+* Regeneration of scales
+* Regular uploads of images 
 
 Post-conditions:
-* 
+* Visual representation of data
 
 ### 3.8 Give Freshness Feedback
-Service Contract summary: 
+Service Contract summary: Give Freshness Feedback will provide the user with feedback on the freshness of items.
 
 Actors: 
-* 
+* AI
 
 Context/scenario: 
-* 
+* The user must be given accurate feedback on how long items have until they perish.
 
 Pre-conditions:
-* 
+* The user must select a specific item they would like feedback for.
 
 Post-conditions:
-* 
+* Accurate feedback must be displayed to the user.
 
 ***
 
