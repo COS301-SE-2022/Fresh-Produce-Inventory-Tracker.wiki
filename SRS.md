@@ -127,7 +127,7 @@ Pre-conditions:
 Post-conditions:
 * 
 
-###3.7
+### 3.7
 Service Contract summary: 
 
 Actors: 
