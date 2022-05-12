@@ -36,6 +36,27 @@ Optional requirements:
 
 ***
 
+## User Stories, Use Cases and Use Case Diagrams
+### User Stories
+* US01: The user should be able to upload an image of an item.
+* US02: The user should be able to upload scale attributes.
+* US03: The user should be notified when a particular item/shelf is low in stock
+* US04: The user should be able to see the current stock of an item.
+
+### Use Cases and Use Case Diagrams
+* User subsystem:
+UC01.
+UC02.
+![DACERS Use Case Diagram](https://user-images.githubusercontent.com/94830893/168119551-67dcf526-e3fc-4dd0-92b5-2f52b6117b29.PNG)
+
+* Notify subsystem:
+
+* Upload subsystem:
+
+* Feedback subsystem:
+
+***
+
 ## 3. Service Contracts
 ### 3.1 Sign Up
 Service Contract summary: Sign up will create a user account for the client using the username and password they have entered.
