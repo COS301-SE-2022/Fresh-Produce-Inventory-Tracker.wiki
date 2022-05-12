@@ -103,7 +103,7 @@ Post-conditions:
 * Can now login to the system with their credentials and see relevant statistics. 
 
 
-### 3.5 
+### 3.5 Upload Scale Attributes
 Service Contract summary: 
 
 Actors: 
@@ -118,7 +118,7 @@ Pre-conditions:
 Post-conditions:
 * 
 
-### 3.6
+### 3.6 Notify User
 Service Contract summary: 
 
 Actors: 
@@ -133,7 +133,22 @@ Pre-conditions:
 Post-conditions:
 * 
 
-### 3.7
+### 3.7 Give Trend Feedback
+Service Contract summary: 
+
+Actors: 
+* 
+
+Context/scenario: 
+* 
+
+Pre-conditions:
+* 
+
+Post-conditions:
+* 
+
+### 3.8 Give Freshness Feedback
 Service Contract summary: 
 
 Actors: 
