@@ -63,6 +63,7 @@ Context/scenario:
 
 Pre-conditions:
 * The user must have a registered account.
+
 *A valid email address and password must be provided.
 
 
