@@ -52,7 +52,7 @@ Post-conditions:
 * A user must have been created and appear in the database.
 * The user will be transported to the produce stock page.
 
-###3.2 Login
+### 3.2 Login
 Service Contract summary: 
 
 Actors: 
@@ -67,7 +67,7 @@ Pre-conditions:
 Post-conditions:
 * 
 
-###3.3 Upload Image
+### 3.3 Upload Image
 Service Contract summary: Upload Image will receive an image from the user and upload it to the data base.
 
 Actors: 
@@ -82,7 +82,7 @@ Pre-conditions:
 Post-conditions:
 * A freshness evaluation will be returned
 
-###3.4 
+### 3.4 
 Service Contract summary: 
 
 Actors: 
@@ -97,7 +97,7 @@ Pre-conditions:
 Post-conditions:
 * 
 
-###3.2 Login
+### 3.5
 Service Contract summary: 
 
 Actors: 
@@ -112,22 +112,7 @@ Pre-conditions:
 Post-conditions:
 * 
 
-###3.5 
-Service Contract summary: 
-
-Actors: 
-* 
-
-Context/scenario: 
-* 
-
-Pre-conditions:
-* 
-
-Post-conditions:
-* 
-
-###3.6
+### 3.6
 Service Contract summary: 
 
 Actors: 
