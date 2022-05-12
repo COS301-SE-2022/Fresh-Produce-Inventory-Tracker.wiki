@@ -63,6 +63,8 @@ UC2.2. The user should be notified about 'freshness' of their specific produce.
 UC3.1. The user should be able to input scale attributes.
 UC3.2. The user should be able to upload an image of an item of produce.
 
+![DACERS UPLOAD Use Case Diagram (1)](https://user-images.githubusercontent.com/94830893/168129572-f73a8698-4027-4e4a-b9a0-546b8613a12e.PNG)
+
 * Feedback subsystem:
 
 UC4.1. The user should be able to view the current stock of a specific item.
