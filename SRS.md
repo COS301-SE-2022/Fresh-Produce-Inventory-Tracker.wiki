@@ -15,6 +15,8 @@ A high level overview consists of:
 Furthermore the system will be easy to use and helpful statistical graphs and charts will be generated and displayed to give the user a friendly, informing and understanding User Interface (UI).
 Security measures will be implemented to ensure the safe and ethical use of the fresh-produce tracker.
 
+***
+
 ## 2. Overall Description
 ### 2.1 User characteristics
 The fresh-produce tracker’s users will be fresh-produce store owners who are attempting to minimise the waste of products and optimise storage. Store owners should be technologically able to upload an image to the system, otherwise no technological expertise is required to operate the system. These store owners could be from any store which has been registered.
@@ -31,7 +33,22 @@ Optional requirements:
 * The system should provide the most optimal stock placement (where to keep stock based on trends).
 * The system should identify fresh Stock disease.
 
+***
+
 ## Service Contracts
+
+***
+
 ## Class diagram
+
+***
+
 ## Quality requirements
+* Availability:
+> The fresh-produce tracker must be accessible at any time to any store owner.
+Usability - The fresh-produce tracker must also allow for simple creation of user accounts as well as easy navigation throughout all pages of the system. This will be prioritised in the front-end.
+Scalability - The fresh-produce tracker must account for multiple concurrent users and should be able to add large groups of user accounts (i.e., new fresh produce distributors) or large groups of items (i.e., setting up a produce store for the first time).
+Performance - User accounts should be created within a reasonable timeframe. Owner accounts must be able to immediately view the stock of an item.
+Maintainability - Database tables should be kept up to date and tested. 
+
 ## Trace-ability matrix
