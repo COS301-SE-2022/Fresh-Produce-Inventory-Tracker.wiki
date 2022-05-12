@@ -217,6 +217,8 @@ Post-conditions:
 
 ## Class diagram
 
+![Copy of Untitled Diagram drawio](https://user-images.githubusercontent.com/94830893/168151045-d40cbea9-0a92-49d6-8eb6-8887846b422b.png)
+
 ***
 
 ## Quality requirements
