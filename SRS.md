@@ -38,6 +38,7 @@ Optional requirements:
 ## 3. Service Contracts
 ### 3.1 Sign Up
 Service Contract summary: Sign up will create a user account for the client using the username and password they have entered.
+
 Actors: 
 * The user (fresh-produce store owner).
 Context/scenario: 
