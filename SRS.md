@@ -21,7 +21,7 @@ Security measures will be implemented to ensure the safe and ethical use of the 
 ### 2.1 User characteristics
 The fresh-produce tracker’s users will be fresh-produce store owners who are attempting to minimise the waste of products and optimise storage. Store owners should be technologically able to upload an image to the system, otherwise no technological expertise is required to operate the system. These store owners could be from any store which has been registered.
 
-### 2.2Functional requirements
+### 2.2 Functional requirements
 * The system should receive item attributes from the user (i.e., the individual weight of an item as well as the quantity for that specific item on a single shelf).
 * The system should keep the stock count of inventory items using a scale.
 * The system should notify the user when a particular item/shelf is low in stock.
@@ -37,9 +37,11 @@ Optional requirements:
 
 ## Service Contracts
 ### Sign Up
-> Service Contract summary: Sign up will create a user account for the client using the username and password they have entered.
-> Actors: The user (fresh-produce store owner).
-> Context/scenario: A fresh-produce store owner who is not registered, would like to access the fresh-produce tracker.
+Service Contract summary: Sign up will create a user account for the client using the username and password they have entered.
+* Actors: 
+The user (fresh-produce store owner).
+* Context/scenario: 
+A fresh-produce store owner who is not registered, would like to access the fresh-produce tracker.
 * Pre-conditions:
 The user may not already have registered.
 * Post-conditions:
