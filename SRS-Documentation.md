@@ -48,7 +48,9 @@ Optional requirements:
 * User subsystem:
 
 UC1.1.  The user should be able to upload an image of an item.
+
 UC1.2.  The user should be able to upload scale attributes.
+
 UC1.3.  The user should be able to reset their password.
 
 ![DACERS USER Use Case Diagram FINAL](https://user-images.githubusercontent.com/94830893/168129758-533d690f-c6e6-487b-bd54-54f7a3affab2.PNG)
