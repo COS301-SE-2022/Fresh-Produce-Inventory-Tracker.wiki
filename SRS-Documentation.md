@@ -56,6 +56,7 @@ UC1.3.  The user should be able to reset their password.
 
 ![DACERS USER Use Case Diagram FINAL](https://user-images.githubusercontent.com/94830893/168129758-533d690f-c6e6-487b-bd54-54f7a3affab2.PNG)
 
+
 * Notify subsystem:
 
 UC2.1. The user should be notified for specific events (i.e., resetting a password or when stock is low for a specific product).
@@ -64,6 +65,7 @@ UC2.2. The user should be notified about 'freshness' of their specific produce.
 
 ![DACERS NOTIFY Use Case Diagram FINAL](https://user-images.githubusercontent.com/94830893/168130467-83858e20-06af-4707-a677-4d0f526c7a6a.PNG)
 
+
 * Upload subsystem:
 
 UC3.1. The user should be able to input scale attributes.
@@ -71,6 +73,7 @@ UC3.1. The user should be able to input scale attributes.
 UC3.2. The user should be able to upload an image of an item of produce.
 
 ![DACERS UPLOAD Use Case Diagram (1)](https://user-images.githubusercontent.com/94830893/168129572-f73a8698-4027-4e4a-b9a0-546b8613a12e.PNG)
+
 
 * Feedback subsystem:
 
@@ -215,13 +218,13 @@ Post-conditions:
 
 ***
 
-## Class diagram
+## 5. Class diagram
 
 ![Copy of Untitled Diagram drawio](https://user-images.githubusercontent.com/94830893/168151045-d40cbea9-0a92-49d6-8eb6-8887846b422b.png)
 
 ***
 
-## Quality requirements
+## 6. Quality requirements
 * Availability:
 > The fresh-produce tracker must be accessible at least 95% of the time to any store owner.
 * Usability: 
@@ -233,7 +236,7 @@ Post-conditions:
 * Maintainability:
 > Database tables should be kept up to date and tested. 
 
-## Trace-ability matrix
+## 7. Trace-ability matrix
 
 ![image](https://user-images.githubusercontent.com/94830893/168131459-542dc155-a8f9-4ce5-bae3-81a8b6be576b.png)
 
