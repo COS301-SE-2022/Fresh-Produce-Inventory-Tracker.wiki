@@ -1,4 +1,7 @@
 # Fresh Produce Inventory Tracker
+
+***
+
 ## 1. Introduction
 ### 1.1 Purpose
 Allow various fresh-produce store owners to use this system to keep track of their inventory,  manage stock count and monitor product freshness.
@@ -236,8 +239,12 @@ Post-conditions:
 * Maintainability:
 > Database tables should be kept up to date and tested. 
 
+***
+
 ## 7. Trace-ability matrix
 
 ![image](https://user-images.githubusercontent.com/94830893/168131459-542dc155-a8f9-4ce5-bae3-81a8b6be576b.png)
 
+
+***
 
