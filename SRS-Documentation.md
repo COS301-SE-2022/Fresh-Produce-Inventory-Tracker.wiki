@@ -45,11 +45,17 @@ Optional requirements:
 
 ### Use Cases and Use Case Diagrams
 * User subsystem:
-UC01.
-UC02.
+
+UC1.1. The system should allow any user to upload an image.
+UC1.2. The system should allow any user to upload scale attributes.
+UC1.3. The system should allow any user to reset their password.
+
 ![DACERS Use Case Diagram](https://user-images.githubusercontent.com/94830893/168119551-67dcf526-e3fc-4dd0-92b5-2f52b6117b29.PNG)
 
 * Notify subsystem:
+
+UC2.1. The system should notify the user for specific events (i.e., resetting a password or when stock is low for a specific product).
+UC2.2. The system should notify users.
 
 * Upload subsystem:
 
