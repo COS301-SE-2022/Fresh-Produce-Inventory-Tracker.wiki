@@ -43,9 +43,9 @@ Optional requirements:
 ### 3.1 User Stories
 * US01: As the user, I want to be able to upload an image of an item of produce.
 * US02: As the user, I want to be able to upload scale attributes.
-* US03: As the user, I want to be be notified by the system when a particular item/shelf is low in stock.
-* US04: As the user, I want to the current stock of my produce to be displayed.
-* US05: As the user, I want to be able to reset my password.
+* US03: As the user, I want to be be notified by the system for specific events (i.e., resetting a password or when stock is low for a specific product).
+* US04: As the user, I want to be able to reset my password.
+* US05: As the user, I want to the current stock of my produce to be displayed.
 * US06: As the user, I want to be able to see trends/analytics about my produce.
 
 ### 3.2 Use Cases and Use Case Diagrams
