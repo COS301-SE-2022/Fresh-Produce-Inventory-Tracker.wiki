@@ -26,7 +26,7 @@ The fresh-produce tracker’s users will be fresh-produce store owners who are a
 
 ### 2.2 Functional requirements
 * FR1. The system should allow the user to reset their password if it has been forgotten.
-* FR2. The system should receive item attributes from the user (i.e., the individual weight of an item as well as the quantity for that specific item on a single shelf).
+* FR2. The system should allow a store owner to connect a new scale to the system as well as receive the individual weight of an item as well as the quantity for that specific item from the user.
 * FR3. The system should keep the stock count of inventory items using a scale.
 * FR4. The system should be able to notify the user when specific events occur (i.e., forgotten password, low item stock).
 * FR5. The system should receive images of produce on a specific shelf uploaded by the user.
