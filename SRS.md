@@ -27,15 +27,12 @@ The fresh-produce tracker’s users will be fresh-produce store owners who are a
 ### 2.2 Functional requirements
 * FR1. The system should allow the user to reset their password if it has been forgotten.
 * FR2. The system should allow a store owner to connect a new scale to the system as well as receive the individual weight of an item as well as the quantity for that specific item from the user.
-* FR3. The system should keep the stock count of inventory items using a scale.
-* FR4. The system should be able to notify the user when specific events occur (i.e., forgotten password, low item stock).
-* FR5. The system should receive images of produce on a specific shelf uploaded by the user.
-* FR6. The system should monitor and report on ‘freshness’ of perishable items.
+* FR3. The system should be able to notify the user when specific events occur (i.e., low item stock and stock which is in poor condition).
+* FR4. The system should receive images of produce on a specific shelf uploaded by the user, this image will then be used to monitor and report on ‘freshness’ those specific perishable items.
 
 Optional requirements:
-* FR7. The system should provide stock trends (general timeframes for stock).
-* FR8. The system should provide the most optimal stock placement (where to keep stock based on trends).
-* FR9. The system should identify fresh Stock disease.
+* FR5. The system should provide stock trends (i.e., best-selling and worst-selling products) in order to calculate the most optimal stock placement.
+* FR6. The system should identify fresh Stock disease.
 
 ***
 
