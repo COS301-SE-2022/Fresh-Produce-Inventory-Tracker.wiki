@@ -261,20 +261,20 @@ Pre-conditions:
 Post-conditions:
 * Trend for that specific item must be displayed to the user.
 
-### 4.12 Edit change profile of current user
-Service Contract summary: Give Freshness Feedback will provide the user with feedback on the freshness of items.
+### 4.12 Edit profile of current user
+Service Contract summary: Edit profile of current user will allow the user to edit their current profile (personal details).
 
 Actors: 
 * The user (fresh-produce store owner).
 
 Context/scenario: 
-* The user must be given accurate feedback on how long items have until they perish.
+* Allow the user to edit their profile details.
 
 Pre-conditions:
-* The user must select a specific item they would like feedback for.
+* The user must edit their profile (personal details).
 
 Post-conditions:
-* Accurate feedback must be displayed to the user.
+* The changes made to the current user's profile should be applied.
 
 
 ***
