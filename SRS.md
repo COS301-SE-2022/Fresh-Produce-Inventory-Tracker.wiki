@@ -232,34 +232,34 @@ Post-conditions:
 * Task(s) must be displayed to the user.
 
 ### 4.10 View average trends
-Service Contract summary: View average trends will provide the user with trends on the average amount of a specific produce sold daily.
+Service Contract summary: View average trends will provide the user with trends on the average amount of all produce sold daily.
 
 Actors: 
 * The user (fresh-produce store owner).
 
 Context/scenario: 
-* The user must be given trends based on the weekly sales of specific produce.
+* The user must be given trends based on the weekly sales of produce.
 
 Pre-conditions:
-* The user must select a specific item they would like to receive trends for.
+* The user must select view trend in the sidebar.
+
+Post-conditions:
+* Trends for all produce must be displayed to the user.
+
+### 4.11 Filter trends
+Service Contract summary: Filter trends will allow the user to filter trends describing the average amount of produce sold daily for a specific product.
+
+Actors: 
+* The user (fresh-produce store owner).
+
+Context/scenario: 
+* The user must be given trends on the average amount of a specific produce sold daily.
+
+Pre-conditions:
+* The user must select a specific item they would like to filter the trend for.
 
 Post-conditions:
 * Trend for that specific item must be displayed to the user.
-
-### 4.11 Filter trends
-Service Contract summary: Give Freshness Feedback will provide the user with feedback on the freshness of items.
-
-Actors: 
-* The user (fresh-produce store owner).
-
-Context/scenario: 
-* The user must be given accurate feedback on how long items have until they perish.
-
-Pre-conditions:
-* The user must select a specific item they would like feedback for.
-
-Post-conditions:
-* Accurate feedback must be displayed to the user.
 
 ### 4.12 Edit change profile of current user
 Service Contract summary: Give Freshness Feedback will provide the user with feedback on the freshness of items.
