@@ -186,7 +186,7 @@ Post-conditions:
 * The specific user will be notified.
 
 ### 4.7 Give Trend Feedback
-Service Contract summary: Supplying the user with accurate information and representing it in grapes for context
+Service Contract summary: Supplying the user with accurate information and trends about produce.
 
 Actors: 
 * AI
