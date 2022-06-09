@@ -108,7 +108,7 @@ Post-conditions:
 Service Contract summary: Login requests a user email and password.
 
 Actors: 
-* The User is the client of the system.
+* The user (fresh-produce store owner).
 
 Context/scenario: 
 * The user is on the login page and wants access to the system they pass in their information. That information is verified by the system and grants or denies access.
@@ -140,7 +140,7 @@ Post-conditions:
 Service Contract summary: 
 
 Actors: 
-* The client (fresh-produce store owner).
+* The user (fresh-produce store owner).
 
 Context/scenario: 
 * When a registered user forgot their login credentials and needs to access their profile - they then reset their password and will now be able to Login via their new password 
@@ -159,7 +159,7 @@ Post-conditions:
 Service Contract summary: Upload Scale Attributes will receive various attributes about a scale (i.e., scale ID, type and weight of item, quantity of item) from the user and will be stored in the database.
 
 Actors: 
-* The user (fresh-produce store owner)
+* The user (fresh-produce store owner).
 
 Context/scenario: 
 * The user would like to track the stock of a specific item, hence they input certain attributes which are needed by the system in order to so.
@@ -174,7 +174,7 @@ Post-conditions:
 Service Contract summary: Send a notification to the user when they update their password or if stock for a specific item is low.
 
 Actors: 
-* The client (fresh-produce store owner)
+* The user (fresh-produce store owner).
 
 Context/scenario: 
 * An event occurs in which the user needs to be notified by email. 
@@ -215,6 +215,67 @@ Pre-conditions:
 
 Post-conditions:
 * Accurate feedback must be displayed to the user.
+
+### 4.9 Get task
+Service Contract summary: Get task will provide the user with a task related to produce such as restocking a particular item as it is low in stock or has perished.
+
+Actors: 
+* The user (fresh-produce store owner).
+
+Context/scenario: 
+* The user must be given tasks to complete on the necessary shelves/products.
+
+Pre-conditions:
+* An item should be low in stock or have perished.
+
+Post-conditions:
+* Task(s) must be displayed to the user.
+
+### 4.10 View average trends
+Service Contract summary: View average trends will provide the user with trends on the average amount of a specific produce sold daily.
+
+Actors: 
+* The user (fresh-produce store owner).
+
+Context/scenario: 
+* The user must be given trends based on the weekly sales of specific produce.
+
+Pre-conditions:
+* The user must select a specific item they would like to receive trends for.
+
+Post-conditions:
+* Trend for that specific item must be displayed to the user.
+
+### 4.11 Filter trends
+Service Contract summary: Give Freshness Feedback will provide the user with feedback on the freshness of items.
+
+Actors: 
+* The user (fresh-produce store owner).
+
+Context/scenario: 
+* The user must be given accurate feedback on how long items have until they perish.
+
+Pre-conditions:
+* The user must select a specific item they would like feedback for.
+
+Post-conditions:
+* Accurate feedback must be displayed to the user.
+
+### 4.12 Edit change profile of current user
+Service Contract summary: Give Freshness Feedback will provide the user with feedback on the freshness of items.
+
+Actors: 
+* The user (fresh-produce store owner).
+
+Context/scenario: 
+* The user must be given accurate feedback on how long items have until they perish.
+
+Pre-conditions:
+* The user must select a specific item they would like feedback for.
+
+Post-conditions:
+* Accurate feedback must be displayed to the user.
+
 
 ***
 
