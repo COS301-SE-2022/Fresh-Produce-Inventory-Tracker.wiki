@@ -37,8 +37,8 @@ The fresh-produce tracker’s users will be fresh-produce store owners who are a
   * The system should be able to create a notification.
   * The system should be able to specify that a notification has been created.
 * FR4. The system should receive images of produce on a specific shelf uploaded by the user, this image will then be used to monitor and report on ‘freshness’ those specific perishable items.
-  * The system should allow the user to upload an image from a specific page (mobile page and inventory page)
-  * The system should allow the user to take an image and upload is right away.
+  * The system should allow the user to upload an image from a specific page (inventory page)
+  * The system should allow the user to take an image and upload is right away (mobile page)
   * The system should take an uploaded image and use AI to report on the freshness of the produce in the image
 
 Optional requirements:
