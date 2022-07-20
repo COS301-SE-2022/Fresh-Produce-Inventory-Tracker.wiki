@@ -43,7 +43,11 @@ The fresh-produce tracker’s users will be fresh-produce store owners who are a
 
 Optional requirements:
 * FR5. The system should provide stock trends (i.e., best-selling and worst-selling products) in order to calculate the most optimal stock placement.
+  * The system should save stock sales over a set period of time
+  * The system should display the tends on the trends page
 * FR6. The system should identify fresh Stock disease.
+  * The system should check the uploaded images for any diseases
+  * The system should notify the user of any diseases found
 
 ***
 
