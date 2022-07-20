@@ -26,20 +26,20 @@ The fresh-produce tracker’s users will be fresh-produce store owners who are a
 
 ### 2.2 Functional requirements
 * FR1. The system should allow the user to reset their password if it has been forgotten or change their password.
- 1.  The system should allow the user to click a forget password button on the login page
-** The system should allow the user to click a change password button on the user profile or in the settings 
+  *  The system should allow the user to click a forget password button on the login page
+  * The system should allow the user to click a change password button on the user profile or in the settings 
 * FR2. The system should allow a store owner to create and receive data from a new scale.
-** The system should allow the user to create a scale
-** The system should allow a user to connect to an existing scale
-** The system should send data of the created or existing scale to the user
-** The system should receive individual weight and quantity when scale is created or updated.
+  * The system should allow the user to create a scale
+  * The system should allow a user to connect to an existing scale
+  * The system should send data of the created or existing scale to the user
+  * The system should receive individual weight and quantity when scale is created or updated.
 * FR3. The system should be able to notify the user when specific events occur (i.e., low item stock and stock which is in poor condition).
-** The system should be able to create a notification.
-** The system should be able to specify that a notification has been created.
+  * The system should be able to create a notification.
+  * The system should be able to specify that a notification has been created.
 * FR4. The system should receive images of produce on a specific shelf uploaded by the user, this image will then be used to monitor and report on ‘freshness’ those specific perishable items.
-** The system should allow the user to upload an image from a specific page (mobile page and inventory page)
-** The system should allow the user to take an image and upload is right away.
-** The system should take an uploaded image and use AI to report on the freshness of the produce in the image
+  * The system should allow the user to upload an image from a specific page (mobile page and inventory page)
+  * The system should allow the user to take an image and upload is right away.
+  * The system should take an uploaded image and use AI to report on the freshness of the produce in the image
 
 Optional requirements:
 * FR5. The system should provide stock trends (i.e., best-selling and worst-selling products) in order to calculate the most optimal stock placement.
