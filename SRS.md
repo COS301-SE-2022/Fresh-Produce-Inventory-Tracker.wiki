@@ -26,7 +26,7 @@ The fresh-produce tracker’s users will be fresh-produce store owners who are a
 
 ### 2.2 Functional requirements
 * FR1. The system should allow the user to reset their password if it has been forgotten or change their password.
-** The system should allow the user to click a forget password button on the login page
+### The system should allow the user to click a forget password button on the login page
 ** The system should allow the user to click a change password button on the user profile or in the settings 
 * FR2. The system should allow a store owner to create and receive data from a new scale.
 ** The system should allow the user to create a scale
