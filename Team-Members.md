@@ -34,7 +34,7 @@
 <br/>
 <div>
     <h3>Michael Geere<h3>
-      <h5>I am a final year Computer Science student who has a passion for the back-end of software development. Every now and then I have experiemnted with front-end development but believe my strength lies in database connections.  </h5>
+      <h5> I am a BSc Computer Science student and backend developer with a passion for artificial intelligence, specifically deep learning and neural networks. I was part of the implementation the 'business layer' of our fresh produce inventory tracker system. This included training deep learning algorithms, specifically convolutional neural networks using TensorFlow to monitor and report on the freshness of produce. I also performed unit tests using Jest in order to ensure the system satisfied the functional requirements as well as non-functional tests to ensure performance and scalability when the system is under stressful loads. </h5>
    <a href="https://www.linkedin.com/in/michael-geere-b8271323a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
     <a href="https://github.com/michaelgeere"> <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a><br/>
     <img src="https://github-readme-stats.vercel.app/api?username=michaelgeere" />
