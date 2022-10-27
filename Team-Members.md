@@ -19,7 +19,7 @@
 <div>
     <h3>Awelani Murovhi<h3>
     <h5>I am studying BSc Information and Knowledge System (Software Development Stream), I'm interested in the front-end work and thus I'll be working on the client side of the project.</h5>
-   <a href=""><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+   <a href="https://linkedin.com/in/awelani-murovhi-620222182"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
     <a href="https://github.com/u18335412"> <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a><br/>
     <img src="https://github-readme-stats.vercel.app/api?username=u18335412" />
 </div>
